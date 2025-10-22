@@ -1,0 +1,527 @@
+{
+  "boolean": [
+    {
+      "id": 1,
+      "name": "是",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "name": "否",
+      "value": 0
+    }
+  ],
+  "enabled": [
+    {
+      "id": 1,
+      "name": "启用",
+      "value": 1
+    },
+    {
+      "id": 2,
+      "name": "禁用",
+      "value": 0
+    }
+  ],
+  "dateMonth": [
+    {
+      "id": 1,
+      "name": "上个月",
+      "unit": "month",
+      "value": -1
+    }
+  ],
+  "monthRange": [
+    {
+      "id": 99,
+      "name": "本月",
+      "unit": "month",
+      "value": 0
+    },
+    {
+      "id": 1,
+      "name": "上个月",
+      "unit": "month",
+      "value": -1
+    },
+    {
+      "id": 2,
+      "name": "前两个月",
+      "unit": "month",
+      "value": -2
+    },
+    {
+      "id": 3,
+      "name": "前三个月",
+      "unit": "month",
+      "value": -3
+    },
+    {
+      "id": 4,
+      "name": "前四个月",
+      "unit": "month",
+      "value": -4
+    },
+    {
+      "id": 5,
+      "name": "前五个月",
+      "unit": "month",
+      "value": -5
+    },
+    {
+      "id": 6,
+      "name": "前六个月",
+      "unit": "month",
+      "value": -6
+    }
+  ],
+  "date": [
+    {
+      "id": 1,
+      "name": "昨天",
+      "unit": "day",
+      "value": -1
+    }
+  ],
+  "dateRange": [
+    {
+      "id": 1,
+      "name": "前1天",
+      "unit": "day",
+      "value": -1
+    },
+    {
+      "id": 2,
+      "name": "前7天",
+      "unit": "day",
+      "value": -7
+    },
+    {
+      "id": 3,
+      "name": "前14天",
+      "unit": "day",
+      "value": -14
+    },
+    {
+      "id": 4,
+      "name": "前30天",
+      "unit": "day",
+      "value": -30
+    },
+    {
+      "id": 5,
+      "name": "上周",
+      "unit": "week",
+      "value": -1
+    },
+    {
+      "id": 6,
+      "name": "上个月",
+      "unit": "month",
+      "value": -1
+    },
+    {
+      "id": 7,
+      "name": "当天",
+      "unit": "day",
+      "value": 0
+    },
+    {
+      "id": 8,
+      "name": "前3天",
+      "unit": "day",
+      "value": -3
+    }
+  ],
+  "dateTimeRange": [
+    {
+      "id": 1,
+      "name": "前1天",
+      "unit": "day",
+      "value": -1
+    },
+    {
+      "id": 2,
+      "name": "前7天",
+      "unit": "day",
+      "value": -7
+    },
+    {
+      "id": 3,
+      "name": "前14天",
+      "unit": "day",
+      "value": -14
+    },
+    {
+      "id": 4,
+      "name": "上个月",
+      "unit": "month",
+      "value": -1
+    },
+    {
+      "id": 5,
+      "name": "当天",
+      "unit": "day",
+      "value": 0
+    }
+  ],
+  "wxtTransformPeriod": [
+    {
+      "id": 1,
+      "name": "15天"
+    },
+    {
+      "id": 2,
+      "name": "30天"
+    },
+    {
+      "id": 3,
+      "name": "7天"
+    }
+  ],
+  "ztcTransformPeriod": [
+    {
+      "id": 1,
+      "name": "15天累计"
+    },
+    {
+      "id": 2,
+      "name": "30天累计"
+    },
+    {
+      "id": 3,
+      "name": "1天转化"
+    },
+    {
+      "id": 4,
+      "name": "3天转化"
+    },
+    {
+      "id": 5,
+      "name": "7天转化"
+    },
+    {
+      "id": 6,
+      "name": "15天转化"
+    }
+  ],
+  "ztcDataContent": [
+    {
+      "id": 1,
+      "name": "账户"
+    },
+    {
+      "id": 2,
+      "name": "计划"
+    },
+    {
+      "id": 3,
+      "name": "单元"
+    },
+    {
+      "id": 4,
+      "name": "关键词"
+    },
+    {
+      "id": 5,
+      "name": "人群"
+    },
+    {
+      "id": 6,
+      "name": "创意"
+    },
+    {
+      "id": 7,
+      "name": "地域"
+    },
+    {
+      "id": 8,
+      "name": "市级别地域"
+    },
+    {
+      "id": 9,
+      "name": "权益"
+    }
+  ],
+  "datePeriod": [
+    {
+      "id": 1,
+      "name": "昨日"
+    },
+    {
+      "id": 2,
+      "name": "过去 7 天"
+    },
+    {
+      "id": 3,
+      "name": "过去 14 天"
+    },
+    {
+      "id": 4,
+      "name": "过去 30 天"
+    }
+  ],
+  "dy_account_type": [
+    {
+      "id": 1,
+      "name": "全部",
+      "value": ""
+    },
+    {
+      "id": 2,
+      "name": "微信",
+      "value": "WX"
+    },
+    {
+      "id": 3,
+      "name": "支付宝-生效中",
+      "value": "NEW_ZFB"
+    },
+    {
+      "id": 4,
+      "name": "支付宝",
+      "value": "ZFB"
+    },
+    {
+      "id": 5,
+      "name": "抖音支付",
+      "value": "HZ"
+    },
+    {
+      "id": 6,
+      "name": "聚合支付",
+      "value": "PA"
+    }
+  ],
+  "dy_jlqc_time_type": [
+    {
+      "id": 1,
+      "name": "汇总",
+      "value": "All"
+    },
+    {
+      "id": 2,
+      "name": "分日",
+      "value": "Day"
+    },
+    {
+      "id": 3,
+      "name": "分时",
+      "value": "Hour"
+    }
+  ],
+  "dy_jlqc_tsp_type": [
+    {
+      "id": 1,
+      "name": "抖音号",
+      "value": "抖音号"
+    },
+    {
+      "id": 2,
+      "name": "商品",
+      "value": "商品"
+    },
+    {
+      "id": 3,
+      "name": "广告组",
+      "value": "广告组"
+    },
+    {
+      "id": 4,
+      "name": "计划",
+      "value": "计划"
+    },
+    {
+      "id": 5,
+      "name": "创意",
+      "value": "创意"
+    },
+    {
+      "id": 6,
+      "name": "词汇",
+      "value": "词汇"
+    }
+  ],
+  "dy_jlqc_tzb_type": [
+    {
+      "id": 1,
+      "name": "抖音号",
+      "value": "抖音号"
+    },
+    {
+      "id": 2,
+      "name": "直播间",
+      "value": "直播间"
+    },
+    {
+      "id": 3,
+      "name": "广告组",
+      "value": "广告组"
+    },
+    {
+      "id": 4,
+      "name": "计划",
+      "value": "计划"
+    },
+    {
+      "id": 5,
+      "name": "创意",
+      "value": "创意"
+    },
+    {
+      "id": 6,
+      "name": "词汇",
+      "value": "词汇"
+    }
+  ],
+  "temu_settle_data": [
+    {
+      "id": 1,
+      "name": "账户概览",
+      "value": "账户概览"
+    },
+    {
+      "id": 2,
+      "name": "资金限制",
+      "value": "资金限制"
+    },
+    {
+      "id": 3,
+      "name": "结算数据",
+      "value": "结算数据"
+    },
+    {
+      "id": 4,
+      "name": "履约服务",
+      "value": "履约服务"
+    },
+    {
+      "id": 5,
+      "name": "扣款明细",
+      "value": "扣款明细"
+    },
+    {
+      "id": 6,
+      "name": "EPR费用明细",
+      "value": "EPR费用明细"
+    },
+    {
+      "id": 7,
+      "name": "财务明细-结算",
+      "value": "财务明细-结算"
+    },
+    {
+      "id": 8,
+      "name": "财务明细-流出",
+      "value": "财务明细-流出"
+    }
+  ],
+  "transform_key_type": [
+    {
+      "id": 1,
+      "name": "1天累计数据",
+      "value": "1天累计数据"
+    },
+    {
+      "id": 2,
+      "name": "3天累计数据",
+      "value": "3天累计数据"
+    },
+    {
+      "id": 3,
+      "name": "7天累计数据",
+      "value": "7天累计数据"
+    },
+    {
+      "id": 4,
+      "name": "15天累计数据",
+      "value": "15天累计数据"
+    },
+    {
+      "id": 5,
+      "name": "30天累计数据",
+      "value": "30天累计数据"
+    }
+  ],
+  "temu_custom_image_collection_method": [
+    {
+      "id": 1,
+      "name": "全部",
+      "value": "all"
+    },
+    {
+      "id": 2,
+      "name": "无定制图",
+      "value": "lack"
+    }
+  ],
+  "tiktok_settle_data": [
+    {
+      "id": 1,
+      "name": "资金账户",
+      "value": "资金账户"
+    },
+    {
+      "id": 2,
+      "name": "结算数据-已出账(账单数据)",
+      "value": "结算数据-已出账(账单数据)"
+    },
+    {
+      "id": 3,
+      "name": "结算数据-已出账(订单明细)",
+      "value": "结算数据-已出账(订单明细)"
+    },
+    {
+      "id": 4,
+      "name": "结算数据-待出账",
+      "value": "结算数据-待出账"
+    },
+    {
+      "id": 5,
+      "name": "结算数据-已取消",
+      "value": "结算数据-已取消"
+    },
+    {
+      "id": 6,
+      "name": "商家收款管理",
+      "value": "商家收款管理"
+    },
+    {
+      "id": 7,
+      "name": "头程揽收物流费-费用账单",
+      "value": "头程揽收物流费-费用账单"
+    },
+    {
+      "id": 8,
+      "name": "头程揽收物流费-费用明细",
+      "value": "头程揽收物流费-费用明细"
+    },
+    {
+      "id": 9,
+      "name": "赔付管理",
+      "value": "赔付管理"
+    },
+    {
+      "id": 10,
+      "name": "付款管理",
+      "value": "付款管理"
+    }
+  ],
+  "wechat_running_mode": [
+    {
+      "id": 1,
+      "name": "进程注入",
+      "value": "进程注入"
+    },
+    {
+      "id": 2,
+      "name": "模拟人工",
+      "value": "模拟人工"
+    },
+    {
+      "id": 3,
+      "name": "进程注入2",
+      "value": "进程注入2"
+    }
+  ]
+}

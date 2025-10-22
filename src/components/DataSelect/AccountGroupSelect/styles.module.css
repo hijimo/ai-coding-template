@@ -1,0 +1,23 @@
+.addButton {
+  width: 100%;
+  border-top: 1px solid var(--ant-color-border);
+  margin-top: 4px;
+  padding-top: 8px;
+}
+
+.addButton .ant-btn {
+  width: 100%;
+  border: 1px dashed var(--ant-color-border);
+  background: transparent;
+  color: var(--ant-color-text-secondary);
+}
+
+.addButton .ant-btn:hover {
+  border-color: var(--ant-color-primary);
+  color: var(--ant-color-primary);
+  background: var(--ant-color-primary-bg);
+}
+
+.dropdownContent {
+  padding: 0;
+}

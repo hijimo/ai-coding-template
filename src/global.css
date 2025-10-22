@@ -1,0 +1,11 @@
+.ant-pro-page-container-children-container {
+  padding-inline: 0;
+}
+
+.ant-page-header.ant-page-header-ghost {
+  background-color: #fff;
+}
+.ant-pro-footer-bar {
+  left: 200px;
+  width: auto;
+}

@@ -1,0 +1,32 @@
+.searchCard {
+  box-shadow: none !important;
+  text-align: left;
+}
+.searchCard :global(.ant-form-item-label label) {
+  font-weight: 600;
+}
+
+.searchInput :global(.ant-input-group-addon) {
+  padding: 0;
+  border: 0;
+}
+
+.searchInput :global(.ant-btn) {
+  border-radius: 0 4px 4px 0;
+}
+.button {
+  flex: none;
+  padding-right: 32px;
+}
+
+.button :global(.ant-btn-icon) {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.button :global(.anticon) {
+  padding: 8px;
+}

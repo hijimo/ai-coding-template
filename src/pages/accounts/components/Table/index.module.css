@@ -1,0 +1,101 @@
+.card {
+  :global {
+    .ant-card-body {
+      margin: 12px 0;
+      padding: 0;
+    }
+  }
+
+  .buttonBar {
+    position: absolute;
+    top: -18px;
+    right: 12px;
+    transform: translateY(-100%);
+
+    .flex {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+  }
+}
+
+.account {
+  display: flex;
+  align-items: center;
+
+  .icon {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    margin-right: 12px;
+    background-color: #fff;
+    border-radius: 50%;
+  }
+
+  .title {
+    display: inline-block;
+    width: 0;
+    min-width: 100%;
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 16px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    word-break: keep-all;
+  }
+
+  .b {
+    flex: 1;
+    line-height: 1.4;
+  }
+
+  .shopname {
+    display: flex;
+    width: 0;
+    min-width: 100%;
+
+    .text {
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .tags {
+      flex: none;
+      margin-left: 6px;
+
+      :global {
+        .ant-tag {
+          line-height: 16px;
+        }
+      }
+    }
+  }
+}
+
+.accountDetailColumns {
+  .text {
+    display: flex;
+    flex: none;
+    gap: 4px;
+    align-items: center;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .tags {
+    display: flex;
+    flex: 1;
+
+    align-items: center;
+
+    :global {
+      .ant-tag {
+        color: #1677ff;
+        line-height: 16px;
+        border-color: #1677ff;
+        cursor: pointer;
+      }
+    }
+  }
+}
