@@ -1,0 +1,12 @@
+.table :global(.ant-pro-table-list-toolbar-setting-items) {
+  display: none;
+}
+
+.drawer :global(.ant-checkbox-group) {
+  column-gap: 4px;
+}
+.title {
+  margin-left: 60px;
+  margin-bottom: 32px;
+  font-weight: 400;
+}
