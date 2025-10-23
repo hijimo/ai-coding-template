@@ -4,14 +4,7 @@ import HistoryTable from './components/HistoryTable';
 
 const JobIndex: React.FC = () => {
   return (
-    <PageContainer
-      breadcrumb={{
-        items: [
-          { title: '首页', href: '/' },
-          { title: '任务列表', href: '/jobs' },
-        ],
-      }}
-    >
+    <PageContainer>
       <HistoryTable />
     </PageContainer>
   );
